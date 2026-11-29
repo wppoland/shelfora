@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Catalog Pro is feature-complete: scheduled windows, per-role visibility, quote forms and per-rule CTA buttons.',
-        'pl' => 'Catalog Pro jest feature-complete: harmonogram, widoczność per rola, formularz wyceny i CTA per reguła.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Per-role visibility', 'desc' => 'Override hide price, hide add-to-cart and the price notice per customer role, e.g. guest vs wholesale.'],
