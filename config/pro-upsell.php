@@ -22,7 +22,7 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Per-role visibility', 'desc' => 'Override hide price, hide add-to-cart and the price notice per customer role, e.g. guest vs wholesale.'],
-            'pl' => ['title' => 'Widoczność per rola', 'desc' => 'Nadpisz ukrywanie ceny, koszyka i komunikat zastępczy per rola klienta, np. gość vs hurtownik.'],
+            'pl' => ['title' => 'Widoczność zależna od roli', 'desc' => 'Nadpisz ukrywanie ceny, przycisku koszyka i komunikat zastępczy osobno dla każdej roli klienta, np. inaczej dla gościa, inaczej dla hurtownika.'],
         ],
         [
             'en' => ['title' => 'Request a quote', 'desc' => 'A built-in quote form in place of add-to-cart: each request covers the product the form sits on and a quantity, emailed to your team.'],
@@ -34,7 +34,7 @@ return [
         ],
         [
             'en' => ['title' => 'Per-rule CTA', 'desc' => 'Different call-to-action buttons per role, such as contact sales, apply for wholesale or request access.'],
-            'pl' => ['title' => 'CTA per reguła', 'desc' => 'Różne przyciski wezwania do działania per rola, np. kontakt ze sprzedażą, formularz hurtowy albo prośba o dostęp.'],
+            'pl' => ['title' => 'Własne przyciski dla ról', 'desc' => 'Różne przyciski wezwania do działania dla poszczególnych ról, np. kontakt ze sprzedażą, formularz hurtowy albo prośba o dostęp.'],
         ],
     ],
 ];
