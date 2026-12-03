@@ -1,6 +1,6 @@
 === Shelfora - Catalog Mode for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, catalog mode, hide price, hide add to cart, request a quote
+Tags: catalog mode, woocommerce catalog mode, hide price, hide add to cart, request a quote
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
