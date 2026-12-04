@@ -132,6 +132,12 @@ Shelfora does not connect to any external services. Price and add-to-cart visibi
 
 Shelfora is fully translatable and ships the `shelfora.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Shelfora stores its settings in your WordPress database and nothing about shoppers; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/shelfora/privacy/](https://plogins.com/shelfora/privacy/)
+
 == Changelog ==
 
 = 1.1.12 =
