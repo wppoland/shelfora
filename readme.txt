@@ -53,6 +53,8 @@ The plugin is open source. Source code and bug reports live on GitHub at
 
 * [Quotlet - Request a Quote for WooCommerce](https://plogins.com/quotlet/) - in catalog mode, quote products show one Add to quote button where add to cart was (Quotlet 1.3.8 or later).
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Shelfora Pro ==
 
 Shelfora Pro is a separate paid plugin that extends Shelfora.
